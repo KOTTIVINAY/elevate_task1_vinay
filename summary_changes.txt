@@ -1,0 +1,6 @@
+1. Removed duplicates.
+2. Trimmed spaces.
+3. Standardized gender & country.
+4. Unified date format.
+5. Cleaned income.
+6. Filled missing values.

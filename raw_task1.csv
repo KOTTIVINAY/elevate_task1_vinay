@@ -1,0 +1,211 @@
+Customer ID,Full Name,Age,Gender,Country,Signup Date,Annual Income,Purchase Count
+1045,Neha Patel,18.2,Male,uk,2023/02/03,581522,6
+1189,Vivaan Kumar,23.2,Other,india,02/04/2022,"₹613,453",5
+1052,Kavya Gupta,26.9,Male,United Kingdom,25-11-2023,"₹695,158",1
+1185,Sita Gupta,28.2,f,Australia,05/10/2023,313775,3
+1036,Vivaan Patel,20.2,,India,"Mar 22, 2021",513409,1
+1090,Kavya Sharma,34.1,female,uk,"Aug 20, 2020",542145,2
+1034,Aarav Patel,21.5,,uk,2022/05/08,345106,2
+1168,Arjun Reddy,45.2,,U.S.A,17-01-2022,390753,2
+1199,Aarav Das,30.5,O,United Kingdom,31-05-2023,823286,2
+1169,Neha Kumar,28.0,M,U.S.A,"Aug 17, 2021","₹514,812",2
+1096,Sai Reddy,18.3,m,United Kingdom,01/01/2023,151292,0
+1005,Vijay Das,28.1,,U.S.A,27-04-2020,391400,4
+1048,Vijay Das,38.5,Other,UK,"Mar 07, 2022",554117,2
+1019,Arjun Patel,22.7,f,australia,"May 15, 2023",271356,2
+1060,Ramesh Das,37.8,unknown,U.S.A ,"Jul 23, 2020","₹623,466",0
+1156,Kavya Iyer,24.3,F,UK ,"Nov 18, 2023",461777,4
+1175,Anjali Chandra,,Male,UK,"Jan 06, 2024",622080,2
+1068,Anil Kumar,38.0,m,UK,29/10/2023,439944,0
+1039,Sita Gupta,19.4,Male,india,14/06/2020,"₹482,022",3
+1035,Kavya Singh,36.6,Other,UK,10/03/2021,525459,2
+1059,Arjun Patel,32.7,m,USA,"Jan 13, 2024",464123,4
+1032,Anjali Patel,44.8,M,IN,08/03/2022,865077,
+1108,Neha Patel,31.4,female,uk,"Dec 02, 2020","₹783,024",7
+1178,Vijay Chandra,41.6,m,Australia,2023/11/01,"₹537,913",3
+1041,Rahul Patel,35.9,male,IN,2023/09/20,"₹410,823",5
+1151,Sita Iyer,32.0,,United Kingdom,"Mar 22, 2022",188244,3
+1012,Sai Das,26.3,,Australia,"Sep 16, 2022","₹385,740",4
+1146,Vivaan Reddy,36.3,female,United States,20/07/2023,"₹523,255",6
+1030,Anil Chandra,27.7,unknown,United Kingdom,2023/08/22,615746,4
+1074,Neha Singh,42.5,,United States,2023/05/03,560573,4
+1106,Anil Chandra,33.2,unknown,United Kingdom,10/04/2022,329037,5
+1103,Arjun Iyer,27.3,unknown,India,15/12/2022,"₹532,529",5
+1128,Sai Iyer,25.5,m,IN,2021/06/09,477644,6
+1029,Neha Singh,25.2,M,india,16-03-2022,"₹665,949",3
+1017,Ramesh Nair,21.9,Female,Australia,"Aug 19, 2023",431207,4
+1100,Anil Kumar,28.1,male,Australia,"Feb 18, 2023",,1
+1159,Vijay Iyer,20.5,,uk,18/04/2020,,5
+1089,Arjun Gupta,25.8,f,United States,"Oct 06, 2021",255167,2
+1028,Priya Kumar,33.0,female,India,07/01/2022,614038,1
+1154,Priya Reddy,31.9,Female,USA,20-05-2023,530555,3
+1063,Priya Chandra,21.1,Other,uk,"Apr 20, 2020",367278,6
+1169,Neha Kumar,28.0,M,U.S.A,"Aug 17, 2021","₹514,812",2
+1107,Priya Patel,45.1,Other,United Kingdom ,2020/02/17,"₹298,783",3
+1152,Sai Nair,32.8,Female,USA,"Jun 20, 2021",,3
+1095,Rahul Singh,26.9,unknown,United Kingdom,"Jan 06, 2023",366373,2
+1085,Neha Kumar,23.5,Male,U.S.A,12/11/2021,644578,5
+1194,Rahul Singh,20.0,male,India,"Jun 26, 2021",418262,3
+1186,Kavya Kumar,35.7,f,Australia,"Apr 22, 2022",377554,5
+1111,Sita Das,32.6,Female,uk,"Jul 04, 2023","₹486,466",3
+1059,Arjun Patel,32.7,m,USA,"Jan 13, 2024",464123,4
+1124,Vijay Iyer,18.8,Other,United Kingdom,24/05/2023,377229,1
+1191,Neha Singh,26.4,,USA,2022/01/28,687004,1
+1123,Sai Singh,41.2,O,AUS,18-03-2020,690519,1
+1113,Sai Patel,30.5,O,U.S.A,"Sep 16, 2021",880804,4
+1070,Kavya Nair,24.8,M,australia,"Dec 25, 2020",687099,4
+1015,Kiran Reddy,34.2,unknown,United Kingdom,15-09-2021,541964,4
+1167,Neha Das,36.6,unknown,India,24-10-2023,394329,1
+1182,Sai Singh,23.1,unknown,USA,"Oct 03, 2020",359397,2
+1020,Kavya Gupta,18.7,Female,australia,06/06/2023,619660,3
+1195,Arjun Iyer,31.4,Female,USA,29-11-2022,645773,4
+1091,Neha Das,30.8,Female,UK,07/06/2021,"₹341,242",1
+1040,Arjun Gupta,31.6,male,UK,10/09/2022,517059,4
+1117,Anjali Patel,29.7,O,United Kingdom,2021/09/30,660649,2
+1199,Aarav Das,30.5,O,United Kingdom,31-05-2023,823286,2
+1057,Priya Iyer,23.3,m,UK,29/06/2021,262962,2
+1181,Sai Gupta,35.0,O,australia,"Oct 23, 2021",401415,2
+1056,Sai Iyer,,female,australia,2020/03/09,373468,8
+1030,Anil Chandra,27.7,unknown,United Kingdom,2023/08/22,615746,4
+1054,Vivaan Patel,34.9,female,UK,"Feb 23, 2022",165451,4
+1099,Ramesh Iyer,30.0,Female,India ,2020/02/16,469573,6
+1148,Anil Reddy,19.4,female,UK,26-03-2020,333934,4
+1079,Kavya Gupta,30.7,m,IN,25-09-2021,447871,4
+1118,Aarav Kumar,20.7,,UK,2020/02/25,412580,4
+1043,Ramesh Kumar,29.1,M,AUS,2021/06/25,"₹452,228",1
+1018,Rahul Singh,,Other,U.S.A,2022/07/07,453993,3
+1006,Vivaan Chandra,28.1,Other,U.S.A,09/02/2022,420113,4
+1155,Priya Singh,32.3,unknown,india,25/01/2020,543476,2
+1172,Vivaan Patel,,Female,IN ,"Nov 22, 2021",342011,5
+1049,Sai Gupta,32.7,M,Australia,18/06/2022,459470,6
+1170,Anil Sharma,24.0,O,India,28/02/2021,480448,1
+1067,Vivaan Reddy,29.4,M,USA,2020/04/04,368779,6
+1144,Sai Kumar,31.5,male,USA ,"Dec 14, 2021",601142,3
+1055,Anjali Gupta,38.2,Male,IN,10/09/2022,"₹657,739",5
+1098,Vivaan Kumar,32.1,female,australia,05-09-2020,896536,7
+1120,Sai Kumar,36.0,,United Kingdom,2021/06/09,151889,0
+1190,Neha Patel,35.9,f,IN,06-03-2023,288046,2
+1094,Aarav Kumar,27.4,Male,U.S.A,29/06/2021,625335,1
+1176,Aarav Chandra,36.6,Female,AUS,"Nov 10, 2020",358938,5
+1131,Vivaan Nair,35.6,,India,01/06/2022,620666,3
+1013,Priya Patel,31.9,female,india,01/02/2022,415316,0
+1139,Sai Patel,36.5,,United Kingdom,"Jan 08, 2022",500105,3
+1109,Ramesh Singh,32.1,Male,australia,15-11-2022,527583,3
+1133,Priya Iyer,21.5,Male,Australia,23-10-2022,"₹662,069",7
+1164,Aarav Gupta,23.4,F,india,2024/02/02,"₹384,100",4
+1149,Vivaan Patel,,unknown,United States,2024/02/06,708287,2
+1082,Sita Reddy,32.9,,australia,25/10/2022,"₹433,304",3
+1035,Kavya Singh,36.6,Other,UK,10/03/2021,525459,2
+1184,Vijay Singh,33.9,f,IN,"May 30, 2021",764703,5
+1014,Sita Chandra,,m,UK ,04/02/2021,349693,2
+1187,Aarav Iyer,33.8,unknown,australia,"Jan 09, 2024",697365,2
+1083,Ramesh Singh,41.8,male,IN,29-01-2024,"₹435,889",1
+1174,Anjali Patel,32.7,Other,IN,05-09-2023,465618,4
+1188,Anjali Chandra,29.4,m,australia,15-12-2020,237034,4
+1046,Arjun Iyer,24.2,female,Australia,2020/03/21,"₹655,238",3
+1115,Aarav Chandra,28.5,Male,U.S.A,"Dec 19, 2021",411787,3
+1104,Neha Sharma,23.6,Other,United States,15-12-2020,566317,5
+1037,Anil Kumar,31.7,F,uk,"Aug 24, 2023",573207,0
+1171,Vivaan Chandra,22.9,O,Australia,04-09-2021,575072,2
+1196,Anil Das,33.1,Other,Australia,16/08/2020,"₹495,356",1
+1163,Ramesh Das,39.3,m,AUS,2020/04/20,572797,3
+1119,Ramesh Reddy,39.1,female,India,26/12/2021,627837,1
+1192,Arjun Gupta,36.9,M,india,2022/06/17,"₹174,518",0
+1005,Vijay Das,28.1,,U.S.A,27-04-2020,391400,4
+1125,Sai Das,34.7,male,australia,2023/11/10,274585,3
+1183,Priya Sharma,21.4,female,United States,2021/09/15,249533,3
+1076,Vijay Kumar,36.6,F,uk,02-04-2020,377450,5
+1022,Priya Kumar,28.2,male,UK,31-07-2021,540161,
+1092,Aarav Chandra,37.7,m,United Kingdom ,11-12-2020,"₹423,063",1
+1162,Aarav Chandra,36.3,M,U.S.A,"Aug 15, 2020",489562,0
+1003,Sai Patel,35.2,male,AUS,"Nov 04, 2021",535599,0
+1071,Anjali Kumar,32.9,F,USA,18/06/2022,"₹644,888",3
+1086,Anil Singh,26.0,f,india,2021/06/17,646034,0
+1160,Arjun Patel,,Female,India,"Mar 15, 2023",301019,
+1007,Priya Reddy,42.6,M,IN,22-08-2023,579247,3
+1177,Vivaan Nair,30.1,Female,india ,26/05/2022,535198,4
+1121,Aarav Gupta,36.3,female,United States,2021/04/18,465518,7
+1001,Vijay Kumar,34.0,M,india,02-06-2020,558538,1
+1165,Aarav Reddy,37.7,unknown,AUS,"Feb 03, 2020",486617,6
+1078,Kavya Singh,27.6,,IN,"Mar 01, 2020",560305,0
+1114,Vivaan Gupta,49.7,Female,UK,"Jun 30, 2023",578593,3
+1066,Neha Iyer,40.8,,U.S.A,27/04/2022,585341,3
+1047,Priya Singh,26.3,O,United States,12-05-2020,168784,3
+1075,Neha Reddy,27.0,female,United States,28/10/2021,336291,1
+1093,Rahul Iyer,24.4,m,India ,"Dec 05, 2022",525589,3
+1153,Aarav Sharma,24.6,Other,United Kingdom,"May 24, 2020",323371,1
+1088,Anjali Patel,32.6,m,United Kingdom,17/04/2022,"₹651,290",3
+1041,Rahul Patel,35.9,male,IN,2023/09/20,"₹410,823",5
+1011,Aarav Das,26.3,m,UK ,2021/01/23,,3
+1033,Ramesh Kumar,29.9,,australia,20-09-2023,234464,6
+1137,Ramesh Gupta,23.7,,india,21-07-2023,380133,7
+1084,Neha Sharma,25.9,,australia,2021/08/26,417103,1
+1166,Anjali Iyer,33.3,F,India,2021/09/14,504498,2
+1101,Kavya Das,18.7,Female,United Kingdom,2020/08/01,767325,1
+1126,Arjun Chandra,47.5,F,IN,30/12/2020,"₹460,890",1
+1024,Anjali Singh,18.6,F,U.S.A,2021/03/10,258349,8
+1127,Anjali Iyer,22.1,O,UK ,2021/10/27,331187,3
+1010,Neha Chandra,34.3,O,U.S.A,23-08-2020,,3
+1180,Rahul Singh,,O,UK,2023/12/31,,0
+1105,Kiran Das,,F,USA,16-04-2020,537537,0
+1161,Kiran Patel,22.2,Other,United States,2020/04/20,445716,3
+1136,Aarav Nair,42.4,unknown,India,2020/12/28,577500,1
+1112,Sita Kumar,29.8,M,Australia,08-01-2020,617161,4
+1198,Anjali Das,31.2,unknown,United Kingdom,"Jul 08, 2022","₹701,907",2
+1065,Sai Sharma,36.5,O,AUS,2023/04/21,524779,2
+1016,Kavya Sharma,25.5,unknown,AUS ,2022/02/05,88857,2
+1042,Vijay Singh,31.4,,UK,16/10/2022,"₹588,249",1
+1173,Priya Kumar,29.4,F,U.S.A,2023/07/29,447398,6
+1110,Priya Gupta,29.4,male,australia,14-03-2022,515014,3
+1081,Priya Sharma,28.2,M,United Kingdom,27-11-2023,693046,2
+1053,Priya Singh,24.6,Female,uk,"Sep 15, 2023",398538,2
+1027,Neha Kumar,,Male,australia,02-02-2022,"₹409,705",2
+1077,Vijay Das,30.7,unknown,india,2021/11/02,,6
+1044,Anjali Sharma,27.6,Other,uk,28/01/2022,452141,2
+1025,Kavya Reddy,25.6,Female,IN,2020/04/12,477717,1
+1004,Arjun Kumar,42.2,male,USA,"Mar 13, 2021",541037,3
+1197,Ramesh Singh,22.9,unknown,AUS,01-07-2021,449643,1
+1050,Anil Reddy,33.9,F,australia,"May 17, 2020",,1
+1150,Arjun Nair,32.4,male,United States,05/05/2020,101097,2
+1132,Rahul Nair,30.5,F,United Kingdom,"Oct 27, 2022",476418,3
+1200,Kiran Kumar,20.9,female,australia ,06/01/2020,600839,1
+1031,Anil Gupta,25.2,Female,U.S.A,07-04-2020,"₹391,499",1
+1122,Vivaan Das,22.7,F,AUS,2020/01/28,594221,1
+1116,Neha Patel,32.4,male,USA,29/10/2020,479990,3
+1185,Sita Gupta,28.2,f,Australia,05/10/2023,313775,3
+1009,Sai Patel,26.2,Female,India,13/12/2022,"₹806,498",2
+1061,Neha Singh,26.2,male,AUS,05/05/2020,633862,4
+1129,Kavya Nair,30.8,,Australia,29/11/2021,499002,1
+1002,Aarav Singh,28.9,Female,U.S.A,"Sep 06, 2020",487264,4
+1058,Arjun Singh,27.5,unknown,UK,22/02/2020,502408,2
+1023,Rahul Gupta,30.5,unknown,United Kingdom,15-03-2020,917567,5
+1062,Ramesh Chandra,28.5,female,USA,12/02/2020,514343,3
+1064,Priya Gupta,20.4,F,UK,2022/01/30,543041,2
+1008,Aarav Kumar,36.1,Female,India,24/09/2020,531126,2
+1096,Sai Reddy,18.3,m,United Kingdom,01/01/2023,151292,0
+1142,Priya Sharma,40.5,female,IN,"Apr 29, 2021",522393,2
+1087,Anil Das,37.3,m,United Kingdom,29-11-2023,707885,2
+1097,Sai Chandra,32.4,F,Australia,04-03-2022,527080,1
+1069,Arjun Sharma,32.9,M,india,18-06-2022,"₹576,407",4
+1051,Sai Reddy,32.6,M,uk,"Jul 02, 2020",462482,3
+1143,Kiran Iyer,35.1,F,India,28/01/2020,382618,4
+1158,Ramesh Das,,,australia,20-08-2020,579165,5
+1157,Kiran Nair,44.9,,India,07-03-2020,477518,6
+1140,Sai Das,20.2,unknown,IN ,"Nov 04, 2022",523738,2
+1147,Vijay Das,20.1,O,U.S.A,08/06/2023,885489,1
+1102,Kavya Sharma,26.6,female,UK,26-08-2020,588541,4
+1021,Vivaan Kumar,41.7,Male,United Kingdom,02/05/2022,329129,7
+1179,Anjali Das,27.9,F,U.S.A,2023/08/05,746960,4
+1026,Ramesh Iyer,30.9,Male,AUS,"Dec 16, 2023",438881,2
+1135,Vijay Kumar,22.6,Other,AUS,"Jan 19, 2022",347421,2
+1072,Priya Nair,42.3,Male,U.S.A,07/10/2020,,4
+1130,Sai Kumar,26.0,Male,uk,"Aug 28, 2023","₹302,128",2
+1145,Sita Das,32.1,unknown,United Kingdom,2022/11/28,"₹482,773",3
+1193,Vivaan Patel,31.7,unknown,Australia,30/08/2020,236980,4
+1080,Vivaan Singh,,Female,U.S.A,10/12/2022,624371,2
+1134,Anil Reddy,33.8,Other,Australia,07/07/2022,"₹223,264",5
+1103,Arjun Iyer,27.3,unknown,India,15/12/2022,"₹532,529",5
+1138,Kavya Kumar,27.4,,AUS,16/03/2022,475320,5
+1073,Anjali Iyer,29.7,M,USA,03/05/2023,426891,4
+1141,Sita Sharma,31.8,m,UK,30/04/2023,398365,3
+1038,Priya Singh,32.3,Other,U.S.A,05/09/2020,"₹737,020",4
